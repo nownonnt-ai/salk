@@ -1,0 +1,1 @@
+function AddInsight(n){n!==null&&n.ReferenceNumber!==""&&n.MeasurementId!==""&&$.post("/Common/Insights/Add",{model:{Reference:n.ReferenceNumber,MeasurementId:n.MeasurementId},paramsJson:n.Params})}window.rsConf={general:{usePost:!0}}

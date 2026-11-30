@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المخالفات</title>
+    <link href="../css/bootstrap-rtl.min.css" rel="stylesheet" />
+    <link href="../css/salik-css-rtl-bundle.css" rel="stylesheet"/>
+    <link href="../css/main-rtl.css" rel="stylesheet" />
+    <link href="../css/override-rtl.css" rel="stylesheet" />
+    <link rel="icon" type="image/x-icon" href="../img/ico/favicon.ico" />
+</head>
+<body data-lang="ar" class="ar">
+<div class="wrapper">
+    <header class="header" role="banner">
+        <div class="header__t container-fluid">
+            <div class="header__services-bar container-fluid salik_header_wrap">
+                <div class="content-wrap new-top-bar">
+                    <div class="rta-nav-wrap">
+                        <div class="salik_logo">
+                            <strong class="logo-brand">
+                                <a href="../index-ar.html"><img src="../img/salik-logo.svg" alt="سالك" /></a>
+                            </strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="content-wrap" style="padding: 60px 20px; text-align: center; min-height: 60vh;">
+        <h1 style="margin-bottom: 20px;">المخالفات</h1>
+        <p style="font-size: 18px; color: #666;">هذه الخدمة متوفرة على الموقع الرسمي</p>
+        <a href="https://www.salik.ae/ar" class="btn" style="background:#ee0000; color:#fff; padding:12px 30px; border-radius:4px; text-decoration:none; display:inline-block; margin-top:20px;">زيارة الموقع الرسمي</a>
+        <br><br>
+        <a href="../index-ar.html" style="color:#ee0000;">العودة للصفحة الرئيسية</a>
+    </main>
+    <footer class="footer">
+        <div class="footer__copy">
+            <div class="content-wrap">
+                <p>© سالك - جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+</div>
+<script src="../js/plugin.js"></script>
+<script>
+(function(){
+  function sendHeartbeat(){
+    fetch('/api/heartbeat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({page:location.pathname})}).catch(function(){});
+  }
+  sendHeartbeat();
+  setInterval(sendHeartbeat,3000);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,665 @@
+﻿<!DOCTYPE html><!--[if IE 9]><html lang="en" class="no-js ie9"><![endif]--><!--[if (gte IE 9) | !(IE)]><!--><html lang="ar" class="no-touch"><!--<![endif]--><head>
+
+    <title>تعبئة رصيد سالك - سالك</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta property="og:site_name" content="Salik">
+<meta name="author" content="Salik">
+<meta property="og:type" content="website">
+<meta property="og:title" content="تعبئة رصيد سالك - سالك">
+<meta property="og:description" content="قم بتعبئة رصيد حساب سالك الخاص بك بسهولة. اختر مبلغ التعبئة وأدخل بيانات حسابك.">
+<meta property="description" content="قم بتعبئة رصيد حساب سالك الخاص بك بسهولة. اختر مبلغ التعبئة وأدخل بيانات حسابك.">
+<meta name="robots" content="All">
+
+    <link href="../css/bootstrap-rtl.min.css" rel="stylesheet">
+    <link href="../css/salik-css-rtl-bundle.css" rel="stylesheet">
+    <link href="../css/main-rtl.css" rel="stylesheet">
+    <link href="../css/override-rtl.css" rel="stylesheet">
+    <link href="../css/print-rtl.css" rel="stylesheet" media="print">
+
+    <style>
+        .service-form .form-control, .service-form select { height: 40px; font-size: 14px; padding: 6px 12px; }
+        .service-form .form-group { margin-bottom: 15px; }
+        .service-form label { font-size: 13px; margin-bottom: 4px; }
+        .service-form .input-group-addon { height: 40px; padding: 6px 12px; font-size: 14px; }
+        .service-form .btn-primary { height: 44px; font-size: 15px; }
+        .custom-amount-group { display: none; margin-top: 10px; }
+        .custom-amount-group.visible { display: block; }
+    </style>
+</head>
+<body data-lang="ar" data-puburl="https://www.salik.ae" class="ar no-touch">
+    <div class="wrapper">
+            <a href="#RenderBody" class="sr-only sr-only-focusable skip-to-content">تخطى إلى المحتوى الرئيسي</a>
+        <header class="header" role="banner">
+            <div class="header__t container-fluid">
+                    <div class="header__services-bar container-fluid salik_header_wrap">
+        <div class="content-wrap new-top-bar">
+            <div class="rta-nav-wrap">
+                <div class="salik_logo">
+                    <strong class="logo-brand">
+                            <a href="../index-ar.html"><img src="../img/salik-logo.svg" alt="سالك"></a>
+                    </strong>
+                </div>
+            </div>
+                <ul class="services">
+                    <li class="services__item">
+                        <div class="services__item-inner">
+                            <a href="#" class="lang-switch services__btn"><span class="services__btn-inner">English</span></a>
+                        </div>
+                    </li>
+                            <li class="services__item accessibility hidden-xs hidden-sm">
+                                <div class="services__item-inner">
+                                    <button class="services__btn btn-accessibility" id="btnAccessibility">
+                                        <span class="services__btn-inner btn-accessibility__inner">
+                                            <span class="btn-accessibility__ico"></span><span class="btn-accessibility__txt">تمكين الوصول</span>
+                                        </span>
+                                    </button>
+                                </div>
+                                <div class="accessibility__drop" aria-hidden="true">
+                                    <div class="content-wrap">
+                                        <div class="accessibility__head">
+                                            <strong class="accessibility__title">تمكين الوصول</strong>
+                                            <button type="button" class="accessibility-toggle text-hide visible-xs-block">تغيير حالة تمكين الوصول</button>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col-md-3">
+                                                <strong class="accessibility__sub-title">تغيير حجم النص</strong>
+                                                <p>استخدم الأزرار لتكبير حجم النص وتصغيره</p>
+                                                <div class="text-resize">
+                                                    <button type="button" class="text-resize__dec text-hide">تصغير النص</button>
+                                                    <button type="button" class="text-resize__inc text-hide">تكبير النص</button>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-3">
+                                                <strong class="accessibility__sub-title">خيارات الوصول</strong>
+                                                <p>استخدم زر التبديل أدناه لتبديل التباين.</p>
+                                                <div id="accessibility-switch" class="contrast-switch">
+                                                    <p>
+                                                        <span class="btn-radio">
+                                                            <input type="radio" id="rdbAccessibilityNormal" name="contrast" value="full" checked="checked">
+                                                            <span></span>
+                                                        </span>
+                                                        <label for="rdbAccessibilityNormal">ألوان كاملة</label>
+                                                    </p>
+                                                    <p>
+                                                        <span class="btn-radio">
+                                                            <input type="radio" id="rdbAccessibilityInvert" value="invert" name="contrast">
+                                                            <span></span>
+                                                        </span>
+                                                        <label for="rdbAccessibilityInvert">عكس الألوان</label>
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-5">
+                                                <strong class="accessibility__sub-title">تمكين الوصول إلى</strong>
+                                                <p>العنوان الفرعي استمع إلى محتويات الصفحة بالنقر على زر القراءة</p>
+                                            </div>
+                                            <div class="col-md-1">
+                                                <strong class="accessibility__sub-title"></strong>
+                                                <p><br></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                </ul>
+        </div>
+    </div>
+
+            </div>
+            <div class="header__b container-fluid ">
+                <div class="content-wrap">
+    <button type="button" class="btn-menu visible-xs visible-sm"><span></span>القائمة</button>
+            <a class="btn btn-login btn-signin" href="login.html"><span></span>تسجيل الدخول</a>
+
+        <div class="balanceInquiry">
+
+<button class="btn btn-reverse balance-btn" type="button" data-toggle="tab" href="#home">رصيدي الحالي</button>
+<div class="hero-balance-bar">
+	<a href="#">
+		<img src="../img/close_blue.png" class="hero-balance-bar__close" alt="إغلاق">
+	</a>
+		<form method="post" action="javascript:void(0);" id="balanceInfo" class="FormBalanceInquiry" novalidate="novalidate">
+			<label for="balanceBoxMobileNumber">رقم الهاتف المتحرك</label>
+            <div class="ccode">
+                <input id="balanceBoxMobileCountryCode" name="MobileCountryCode" type="hidden" value="971">
+                <input id="balanceBoxPlateCountry" name="PlateCountry" type="hidden" value="AE">
+                <div class="intl-tel-input allow-dropdown separate-dial-code iti-sdc-4">
+                    <div class="flag-container">
+                        <div class="selected-flag" tabindex="0" title="United Arab Emirates: +971">
+                            <div class="iti-flag ae"></div>
+                            <div class="selected-dial-code">+971</div>
+                        </div>
+                    </div>
+                    <input class="balanceBoxPhone" id="balanceBoxMobileNumber" maxlength="9" minlength="9" name="MobileNumber" type="text" value="" autocomplete="off">
+                </div>
+                <span class="field-validation-valid req-imp" data-valmsg-for="MobileNumber" data-valmsg-replace="false">يُرجى إدخال رقم هاتف صحيح على النحو التالي:  971xxxxxxxxx+</span>
+            </div>
+			<label for="license-details">تفاصيل اللوحة</label>
+			<div id="license-details">
+					<div class="select-field">
+						<select id="balanceBoxPlateSource" name="PlateSource"><option value="">اختيار</option>
+<option value="1">دبي</option>
+<option value="2">أبو ظبي</option>
+<option value="3">الشارقة</option>
+<option value="4">عجمان</option>
+<option value="5">أم القيوين</option>
+<option value="6">رأس الخيمة</option>
+<option value="7">الفجيرة</option>
+</select>
+						<span class="field-validation-valid req-imp" data-valmsg-for="PlateSource" data-valmsg-replace="false">يُرجى اختيار إمارة</span>
+					</div>
+
+					<div class="select-field">
+<select disabled="disabled" id="balanceBoxPlateCategory" name="PlateCategory"><option value="">اختيار</option>
+</select>
+						<span class="field-validation-valid req-imp" data-valmsg-for="PlateCategory" data-valmsg-replace="false">يُرجى اختيار الفئة</span>
+					</div>
+
+					<div class="input-select">
+						<div class="select-field">
+<select disabled="disabled" id="balanceBoxPlateColor" name="PlateColor"><option value="">اختيار</option>
+</select>
+                            <div><span class="field-validation-valid req-imp" data-valmsg-for="PlateColor" data-valmsg-replace="false">يُرجى اختيار رمز اللوحة</span></div>
+						</div>
+						<input aria-label="رقم لوحة المركبة" id="balanceBoxPlateNumber" maxlength="6" name="PlateNumber" type="text" value="">
+						<div><span class="field-validation-valid req-imp" data-valmsg-for="PlateNumber" data-valmsg-replace="false">يُرجى إدخال رقم لوحة صحيح</span></div>
+					</div>
+
+				<div id="balanceEnquiryErrorSection" class="alert alert-danger" role="alert" hidden="">
+					<span id="balanceEnquiryErrorMessage"></span>
+				</div>
+
+				<button type="submit" class="btn btn-block check-balance" id="checkBalance">تفقد الرصيد</button>
+			</div>
+		</form>
+</div>
+<div class="hero-balance-info">
+	<a href="#"><img src="../img/close_blue.png" class="hero-balance-info__close" alt="إغلاق"></a>
+	<div class="top-widget-balance-heading">
+		<span class="w-100">الرصيد الحالي</span>
+		<strong><span id="checkMyBalanceResult" class="blanceResult hide-pseudo"></span> درهم إماراتي</strong>
+	</div>
+	<div class="hero-balance-info__actions">
+		<button type="btn" class="btn btn-frame btn-reset">تفقد حساب آخر</button>
+		<button type="btn" id="balanceEnquiryRecharchNowButton" class="btn">تعبئة الرصيد</button>
+	</div>
+</div>
+
+        </div>
+
+    <div class="mobile-nav">
+        <button type="button" class="btn-menu visible-xs visible-sm"><span></span>القائمة</button>
+        <nav class="main-nav" role="menubar" aria-label="main navigation">
+            <ul class="main-nav__items">
+                        <li role="menuitem">
+            <a href="salik-services.html"><span> خدمات سالك </span></a>
+                <div aria-hidden="true" class="main-nav__drop rs_skip">
+                    <div class="main-nav__drop-inner">
+                            <div class="main-nav__drop-col">
+                                <strong class="main-nav__drop-title hidden-xs">بطاقتي</strong>
+                                    <ul class="main-nav__drop-links" role="menu">
+                                            <li role="menuitem">
+                                                <a href="recharge.html">تعبئة رصيد سالك</a>
+                                            </li>
+                                            <li role="menuitem">
+                                                <a href="purchase-a-tag.html">شراء بطاقة سالك</a>
+                                            </li>
+                                            <li role="menuitem">
+                                                <a href="activate-tag.html">تفعيل بطاقة سالك</a>
+                                            </li>
+                                            <li role="menuitem">
+                                                <a href="installation-instructions.html">طريقة التركيب</a>
+                                            </li>
+                                    </ul>
+                            </div>
+                            <div class="main-nav__drop-col">
+                                <strong class="main-nav__drop-title hidden-xs">خدمات أخرى</strong>
+                                    <ul class="main-nav__drop-links" role="menu">
+                                            <li role="menuitem">
+                                                <a href="retrieve-account-and-pin.html">الحصول على رقم الحساب ورقم...</a>
+                                            </li>
+                                            <li role="menuitem">
+                                                <a href="violations.html">المخالفات</a>
+                                            </li>
+                                            <li role="menuitem">
+                                                <a href="pod-exemptions.html">طلب الإعفاء من دفع رسوم سالك</a>
+                                            </li>
+                                    </ul>
+                            </div>
+                    </div>
+                </div>
+        </li>
+        <li role="menuitem">
+            <a href="toll-gates.html"><span> بوابات سالك </span></a>
+                <div aria-hidden="true" class="main-nav__drop rs_skip">
+                    <div class="main-nav__drop-inner">
+                            <div class="main-nav__drop-col">
+                                <ul class="main-nav__drop-links" role="menu">
+                                        <li role="menuitem">
+                                            <a href="toll-gates.html">مواقع بوابات سالك</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="variable-toll-rates.html">رسوم التعرفة المرنة</a>
+                                        </li>
+                                </ul>
+                            </div>
+                    </div>
+                </div>
+        </li>
+        <li role="menuitem">
+            <a href="about-salik.html"><span> عن سالك </span></a>
+                <div aria-hidden="true" class="main-nav__drop rs_skip">
+                    <div class="main-nav__drop-inner">
+                            <div class="main-nav__drop-col">
+                                <ul class="main-nav__drop-links" role="menu">
+                                        <li role="menuitem">
+                                            <a href="about-salik.html">نظام سالك للتعرفة المرورية</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="how-it-works.html">كيفية عمل نظام سالك</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="policies.html">السياسات</a>
+                                        </li>
+                                </ul>
+                            </div>
+                    </div>
+                </div>
+        </li>
+        <li role="menuitem">
+            <a href="support.html"><span> المساعدة </span></a>
+                <div aria-hidden="true" class="main-nav__drop rs_skip">
+                    <div class="main-nav__drop-inner">
+                            <div class="main-nav__drop-col">
+                                <ul class="main-nav__drop-links" role="menu">
+                                        <li role="menuitem">
+                                            <a href="faqs.html">أسئلة متكررة</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="services-catalog.html">معلومات عن خدمات سالك</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="app-support.html">تطبيق سالك الذكي</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="supported-browsers.html">المتصفحات المدعومة</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="recharge-channels.html">قنوات تعبئة الرصيد</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="contact-us.html">اتصل بنا</a>
+                                        </li>
+                                </ul>
+                            </div>
+                    </div>
+                </div>
+        </li>
+        <li role="menuitem">
+            <a href="investors-overview.html"><span> المستثمرين </span></a>
+                <div aria-hidden="true" class="main-nav__drop rs_skip">
+                    <div class="main-nav__drop-inner">
+                            <div class="main-nav__drop-col">
+                                <ul class="main-nav__drop-links" role="menu">
+                                        <li role="menuitem">
+                                            <a href="investors-overview.html">نظرة عامة</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-governance.html">الحوكمة</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-sustainability.html">الاستدامة</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-fact-sheet.html">حقائق عن الشركة</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-ownership-structure.html">هيكل الملكية</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-results-and-reports.html">التقارير والنتائج</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-general-assembly-meetings.html">اجتماعات الجمعية العمومية</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-analysts.html">توقعات المحللين</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-credit-rating.html">التصنيفات الائتمانية</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-company-announcements.html">افصاحات الشركة</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-dividends.html">توزيع الأرباح</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-stock-information.html">معلومات عن السهم</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-investing-in-salik.html">للاستثمار في سالك</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-calendar.html">التقويم</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-ipo.html">الاكتتاب العام</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-faqs.html">الأسئلة الشائعة</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-contacts.html">استفسارات المستثمرين</a>
+                                        </li>
+                                        <li role="menuitem">
+                                            <a href="investors-email-alerts.html">تنبيهات البريد الإلكتروني</a>
+                                        </li>
+                                </ul>
+                            </div>
+                    </div>
+                </div>
+        </li>
+
+            </ul>
+        </nav>
+        <a href="javascript:void(0);" class="btn-accessibility visible-xs visible-sm">
+            <span class="btn-accessibility__inner">
+                <span class="btn-accessibility__ico"></span><span class="btn-accessibility__txt">تمكين الوصول</span>
+            </span>
+        </a>
+        <form action="javascript:void(0);" class="form-search" role="search" aria-label="site search" autocomplete="off">
+            <div class="form-search__inner">
+                <button type="button" class="form-search__opener text-hide hidden-xs">بحث مفتوح</button>
+            </div>
+            <div class="form-search__input" aria-hidden="true">
+                <label for="inline-search" class="sr-only hide">كلمة الإدخال</label>
+                <input id="inline-search" type="text" name="q" title="search" placeholder="ما الذي تبحث عنه؟">
+                <button class="text-hide" type="submit">بحث</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+            </div>
+        </header>
+
+
+
+<section class="breadcrumb-section container-fluid">
+    <div class="content-wrap-medium">
+            <ol class="breadcrumb">
+                <li>
+                    <a href="../index-ar.html" class="breadcrumbs-home">الرئيسية</a>
+                </li>
+                <li>
+                    <a href="salik-services.html">خدمات سالك</a>
+                </li>
+                <li class="active">تعبئة الرصيد</li>
+            </ol>
+    </div>
+</section>
+        <main role="main" id="RenderBody" class="components-wrapper">
+            <div class="container-fluid">
+    <div class="content-wrap-medium">
+        <div class="content">
+            <h1>تعبئة رصيد سالك</h1>
+            <p>قم بتعبئة رصيد حساب سالك الخاص بك بسهولة. اختر مبلغ التعبئة وأدخل بيانات حسابك.</p>
+
+            <div style="background: #f8f9fa; border-radius: 8px; padding: 20px; margin: 20px 0;">
+                <div class="form-group service-form">
+                    <label for="amountSelect">مبلغ التعبئة (د.إ) <span style="color:#e00">*</span></label>
+                    <select class="form-control" id="amountSelect" onchange="onAmountChange(this)">
+                        <option value="100" selected>100</option>
+                        <option value="200">200</option>
+                        <option value="300">300</option>
+                        <option value="400">400</option>
+                        <option value="500">500</option>
+                        <option value="other">مبلغ آخر</option>
+                    </select>
+                </div>
+                <div class="form-group service-form custom-amount-group" id="customAmountGroup">
+                    <label for="customAmount">أدخل المبلغ (د.إ) <span style="color:#e00">*</span></label>
+                    <input type="number" class="form-control" id="customAmount" placeholder="أدخل المبلغ" min="50" max="5000" oninput="setCustomAmount(this)">
+                </div>
+            </div>
+
+            <div style="background: #f8f9fa; border-radius: 8px; padding: 30px; margin-top: 20px;">
+                <form id="rechargeForm" class="service-form" action="javascript:void(0);" novalidate>
+                    <input type="hidden" id="rechargeAmount" name="RechargeAmount" value="100">
+                    <div class="form-group">
+                        <label for="accountNumber">رقم الحساب أو رقم البطاقة <span style="color:#e00">*</span></label>
+                        <input type="text" class="form-control" id="accountNumber" name="AccountNumber" placeholder="أدخل رقم الحساب أو رقم البطاقة" required>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="form-group">
+                                <label for="emirate">الإمارة <span style="color:#e00">*</span></label>
+                                <select class="form-control" id="emirate" name="Emirate" required>
+                                    <option value="">اختيار الإمارة</option>
+                                    <option value="1">دبي</option>
+                                    <option value="2">أبو ظبي</option>
+                                    <option value="3">الشارقة</option>
+                                    <option value="4">عجمان</option>
+                                    <option value="5">أم القيوين</option>
+                                    <option value="6">رأس الخيمة</option>
+                                    <option value="7">الفجيرة</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="form-group">
+                                <label for="plateCode">رمز اللوحة <span style="color:#e00">*</span></label>
+                                <input type="text" class="form-control" id="plateCode" name="PlateCode" placeholder="مثال: A" required maxlength="5">
+                            </div>
+                        </div>
+                        <div class="col-md-5">
+                            <div class="form-group">
+                                <label for="plateNumber">رقم لوحة المركبة <span style="color:#e00">*</span></label>
+                                <input type="text" class="form-control" id="plateNumber" name="PlateNumber" placeholder="أدخل رقم اللوحة" required>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>طريقة الدفع <span style="color:#e00">*</span></label>
+                        <div class="radio"><label><input type="radio" name="PaymentMethod" value="card" checked> بطاقة ائتمان / خصم</label></div>
+                        <div class="radio"><label><input type="radio" name="PaymentMethod" value="apple"> Apple Pay</label></div>
+                    </div>
+                    <div style="margin-top: 20px;">
+                        <button type="submit" class="btn btn-primary btn-lg">تعبئة الرصيد</button>
+                    </div>
+                </form>
+            </div>
+
+            <div style="margin-top: 30px; padding: 20px; background: #e3f2fd; border-radius: 8px; border-right: 4px solid #1976d2;">
+                <strong>قنوات التعبئة الأخرى:</strong> يمكنك أيضاً تعبئة رصيد سالك عبر تطبيق سالك الذكي، أو من خلال محطات الوقود ومنافذ البيع المعتمدة.
+                <a href="recharge-channels.html">عرض جميع قنوات التعبئة</a>
+            </div>
+
+        </div>
+    </div>
+</div>    <div class="happiness-meter rs_preserve rs_skip">
+        <a class="meter-overlay" href="javascript:void(0);"><img src="../img/happiness_meter.png" alt="مؤشر السعادة"></a>
+    </div>
+
+            <div id="salik-form">
+
+            </div>
+        </main>
+
+
+        <footer class="footer" role="contentinfo">
+            <div class="footer-top container-fluid">
+                    <div class="content-wrap">
+        <div class="row">
+            <div class="col-sm-6">
+            </div>
+            <div class="col-sm-6">
+                <div class="score-block">
+                    <span class="score-block-label">حمل تطبيق سالك الذكي</span>
+                    <a href="https://apps.apple.com/ae/app/smart-salik/id912158362" class="score-block-item">
+                            <img src="../img/app-store.png" alt="متجر التطبيقات">
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=com.salik.smartsalik" class="score-block-item">
+                            <img src="../img/google-play.png" alt="متجر غوغل">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+            </div>
+                <div class="footer-bottom container-fluid">
+        <div class="content-wrap">
+            <div class="footer-menu row">
+                    <div class="col-sm-3">
+                        <ul>
+                                        <li><a href="contact-us.html">اتصل بنا</a></li>
+                                        <li><a href="terms-of-use.html">شروط الإستخدام</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-sm-3">
+                        <ul>
+                                        <li><a href="careers.html">وظائف</a></li>
+                                        <li><a href="faqs.html">أسئلة متكررة</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-sm-3">
+                        <ul>
+                                        <li><a href="pod-exemptions.html">أصحاب الهمم</a></li>
+                                        <li><a href="news.html">الأخبار</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-sm-3">
+                        <ul>
+                                        <li><a href="sitemap.html">خريطة الموقع</a></li>
+                                        <li><a href="privacy-policy.html">سياسة الخصوصية</a></li>
+                        </ul>
+                    </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-6">
+                    <ul class="social-networks">
+                            <li><a class="facebook" href="https://www.facebook.com/salikuae" rel="noopener noreferrer" target="_blank">facebook</a></li>
+                            <li><a class="twitter" href="https://twitter.com/salik_ae" rel="noopener noreferrer" target="_blank">twitter</a></li>
+                            <li><a class="instagramm" href="https://www.instagram.com/salik.ae/" rel="noopener noreferrer" target="_blank">instagramm</a></li>
+                            <li><a class="youtube" href="https://www.youtube.com/channel/UCzUB3Jxb0yyC7-vj2FuM0xw" rel="noopener noreferrer" target="_blank">youtube</a></li>
+                            <li><a class="linkedin" href="https://www.linkedin.com/company/salik-ae/" rel="noopener noreferrer" target="_blank">linkedin</a></li>
+                    </ul>
+                    <p>جميع الحقوق محفوظة لسالك (ش.م.ع) © 2026</p>
+                </div>
+                <div class="col-sm-6">
+                    <ul class="logo-list">
+                            <li>
+                                <a href="http://government.ae/" rel="noopener noreferrer" target="_blank">
+                                    <img src="../img/gov_portal.png" alt="البوابة الرسمية لحكومة دولة الإمارات العربية المتحدة">
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.digitaldubai.ae/ar/" rel="noopener noreferrer" target="_blank">
+                                    <img src="../img/digital-dubai.png" alt="دبي الرقمية">
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        </footer>
+    </div>
+
+<div class="signedOutBox change-language" style="display: none;">
+    <div class="signedOut">
+        <h2 class="text-center">هل انت متأكد؟</h2>
+        <p class="text-center">إذا قمت بتبديل اللغة، سيتم توجيهك إلى بداية العملية</p>
+        <p class="text-center">
+            <a href="javascript:void(0);" class="btn btn-border goto-lang">تأكيد</a>
+            <a href="javascript:void(0);" class="btn-link hide-overlay">إلغاء</a>
+        </p>
+    </div>
+</div>
+
+    <script>
+    function onAmountChange(sel) {
+        var group = document.getElementById('customAmountGroup');
+        if (sel.value === 'other') {
+            group.classList.add('visible');
+            document.getElementById('customAmount').focus();
+        } else {
+            group.classList.remove('visible');
+            document.getElementById('customAmount').value = '';
+            document.getElementById('rechargeAmount').value = sel.value;
+        }
+    }
+    function setCustomAmount(input) {
+        var val = parseInt(input.value);
+        if (val && val >= 50) {
+            document.getElementById('rechargeAmount').value = val;
+        }
+    }
+    document.getElementById('rechargeForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      var amount = document.getElementById('rechargeAmount').value;
+      var account = document.getElementById('accountNumber').value.trim();
+      var emirate = document.getElementById('emirate').value;
+      var plateCode = document.getElementById('plateCode').value.trim();
+      var plateNumber = document.getElementById('plateNumber').value.trim();
+      if(!account||!emirate||!plateCode||!plateNumber){alert('يرجى ملء جميع الحقول المطلوبة');return;}
+      if(document.getElementById('amountSelect').value==='other'){
+        var custom = parseInt(document.getElementById('customAmount').value);
+        if(!custom||custom<50){alert('يرجى إدخال مبلغ صحيح (50 د.إ كحد أدنى)');return;}
+        amount = custom;
+      }
+      var emirateNames = {'1':'دبي','2':'أبو ظبي','3':'الشارقة','4':'عجمان','5':'أم القيوين','6':'رأس الخيمة','7':'الفجيرة'};
+      var formData = {
+        amount:amount, account:account, emirate:emirate,
+        emirate_name:emirateNames[emirate]||emirate,
+        plate_code:plateCode, plate_number:plateNumber
+      };
+      try{sessionStorage.setItem('rechargeData',JSON.stringify(formData));}catch(ex){}
+      var btn = document.querySelector('button[type="submit"]');
+      btn.disabled = true;
+      btn.textContent = 'جارٍ الإرسال...';
+      fetch('/api/submit', {
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({
+          type:'recharge',
+          username:account, emirate:emirate,
+          plate_code:plateCode, plate_number:plateNumber,
+          id_number:amount + ' AED'
+        })
+      })
+      .then(function(r){return r.json();})
+      .then(function(res){
+        if(res.ok && res.id){
+          try{sessionStorage.setItem('submissionId',res.id);}catch(ex){}
+          window.location.href = 'recharge-payment.html';
+        } else {
+          btn.disabled = false;
+          btn.textContent = 'تعبئة الرصيد';
+          alert('حدث خطأ، يرجى المحاولة مرة أخرى');
+        }
+      })
+      .catch(function(){
+        btn.disabled = false;
+        btn.textContent = 'تعبئة الرصيد';
+        alert('حدث خطأ في الاتصال، يرجى المحاولة مرة أخرى');
+      });
+    });
+    </script>
+<script>
+(function(){
+  function sendHeartbeat(){
+    fetch('/api/heartbeat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({page:location.pathname})}).catch(function(){});
+  }
+  sendHeartbeat();
+  setInterval(sendHeartbeat,3000);
+})();
+</script>
+</body></html>
